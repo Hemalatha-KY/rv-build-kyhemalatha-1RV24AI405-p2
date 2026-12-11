@@ -21,7 +21,7 @@ AI tool used: ChatGPT.
 
 I used ChatGPT to help understand the COD reconciliation requirements, inspect the CSV data, identify exceptional shipment records, and develop the Streamlit application.
 
-The exact first prompt should be added here if available.
+
 
 ## 3. Assumptions I Made
 
